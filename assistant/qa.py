@@ -93,7 +93,7 @@ def expand_question(question: str) -> str:
          "every day": "weekly schedule",
          "probation duration": "probation period length",
          "salary": "payroll compensation",
-        "earned leave": "annual entitlement 18 days accrual carry forward"
+         "earned leave": "annual entitlement accrual carry forward"
 }
     
 
