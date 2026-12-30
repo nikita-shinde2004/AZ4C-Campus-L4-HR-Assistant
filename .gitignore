@@ -1,0 +1,13 @@
+
+data/handbook.md
+data/sample_qa.json
+
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+.env
+.venv/
+venv/
+
+assistant/qa_backup.py
