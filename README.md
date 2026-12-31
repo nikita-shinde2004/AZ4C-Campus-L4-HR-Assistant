@@ -29,9 +29,11 @@ A wrong answer here is worse than no answer: an employee who is told the wrong n
 ## Get started
 
 ```bash
+
 python data/generate.py --me nikitakacharushinde@gmail.com
 
-   # use the email your invitation was sent to
+  # use the email your invitation was sent to
+
 pip install -r requirements.txt
 python -m pytest            # the sample tests: they fail until you write your code
 ```
@@ -136,7 +138,11 @@ repository link and the video link before the deadline.
    python -m pytest -q
    ```
 
-5. Try the assistant:
+5. Run the assistant module:
+
+    python -m assistant.qa
+
+6. Try the assistant:
 
    ```python
    from assistant.qa import answer
