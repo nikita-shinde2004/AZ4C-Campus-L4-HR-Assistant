@@ -140,7 +140,8 @@ repository link and the video link before the deadline.
 
 5. Run the assistant module:
 
-    python -m assistant.qa
+   ```bash
+   python -m assistant.qa
 
 6. Try the assistant:
 
